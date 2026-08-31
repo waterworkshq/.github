@@ -36,9 +36,9 @@ Engineering essays, launch retros, and the convictions that survive the building
 Latest:
 
 <!-- essays-start -->
+- [Delete it and watch where complexity goes](https://pressure.quest/log/delete-it-and-watch-where-complexity-goes/)
 - [The Feed Is Already on Your Mind](https://pressure.quest/log/the-feed-is-already-on-your-mind/)
 - [Thinking is not yet learning](https://pressure.quest/log/thinking-is-not-yet-learning/)
-- [The backlog that no longer existed](https://pressure.quest/log/the-backlog-that-no-longer-existed/)
 <!-- essays-end -->
 
 ## Say hi
