@@ -36,7 +36,7 @@ Engineering essays, launch retros, and the convictions that survive the building
 Latest:
 
 <!-- essays-start -->
-- [Pressure Testing Is a System](https://pressure.quest/lore/pressure-testing-systems/)
+- [History must outlive what it records](https://pressure.quest/log/history-must-outlive-what-it-records/)
 - [The table was full](https://pressure.quest/log/the-table-was-full/)
 - [Delete it and watch where complexity goes](https://pressure.quest/log/delete-it-and-watch-where-complexity-goes/)
 <!-- essays-end -->
