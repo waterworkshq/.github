@@ -36,9 +36,9 @@ Engineering essays, launch retros, and the convictions that survive the building
 Latest:
 
 <!-- essays-start -->
+- [We are making our agents too human](https://pressure.quest/log/we-are-making-our-agents-too-human/)
 - [History must outlive what it records](https://pressure.quest/log/history-must-outlive-what-it-records/)
 - [The table was full](https://pressure.quest/log/the-table-was-full/)
-- [Delete it and watch where complexity goes](https://pressure.quest/log/delete-it-and-watch-where-complexity-goes/)
 <!-- essays-end -->
 
 ## Say hi
